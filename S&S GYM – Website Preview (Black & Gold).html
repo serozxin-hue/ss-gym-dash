@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>S&S GYM – Website Preview</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0a;--bg2:#121212;--card:#161616;--line:#2a2418;--gold:#c9a24b;--gold2:#e6c778;--ink:#f3eedf;--mut:#9b9482;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a}}
+:root[data-theme="dark"]{--bg:#0a0a0a}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Helvetica Neue",Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#050505;z-index:10}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;margin:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#050505;border-bottom:1px solid var(--gold)}
+.hd{max-width:1200px;margin:auto;display:flex;align-items:center;gap:22px;padding:12px 18px}
+.logo{font:600 21px Georgia,serif;color:var(--gold2);letter-spacing:.16em;white-space:nowrap}
+.logo small{font:10px Arial;letter-spacing:.3em;color:var(--mut);display:block;margin-top:-2px}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{color:#cfc8b5;text-decoration:none;font-size:13px;padding:10px 12px;white-space:nowrap;border-bottom:2px solid transparent;letter-spacing:.04em}
+nav a:hover{color:var(--gold2)}nav a.on{color:var(--gold2);border-bottom-color:var(--gold)}
+.out{border:1px solid var(--gold);color:var(--gold2);background:none;padding:8px 14px;font-size:13px;cursor:default;white-space:nowrap}
+main{max-width:1200px;margin:auto;padding:28px 18px 60px}
+.page{display:none}.page.on{display:block}
+.hero{padding:34px 24px;border:1px solid var(--line);background:linear-gradient(120deg,#000 55%,#1a1406);margin-bottom:20px}
+.hero h1{font-size:clamp(26px,5vw,42px);color:var(--ink)}.hero h1 span{color:var(--gold2)}
+.hero p{color:var(--mut);max-width:560px;margin:10px 0 18px}
+.ph{margin-bottom:20px}.ph h2{font-size:clamp(24px,4vw,32px)}.ph h2::after{content:"";display:block;width:46px;height:2px;background:var(--gold);margin-top:8px}
+.ph p{color:var(--mut);margin:8px 0 0}
+.btn{background:var(--gold);color:#0a0a0a;border:0;padding:12px 20px;font-weight:700;font-size:14px;min-height:46px;letter-spacing:.04em;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:none;color:var(--gold2);border:1px solid var(--gold)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.g{display:grid;gap:14px;margin-bottom:14px}
+.k{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.t{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);padding:18px}
+.card h3{font-size:18px;color:var(--gold2)}
+.kl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.kv{font:500 30px Georgia,serif;color:var(--ink);margin-top:4px}
+.box{border:1px dashed #3a3220;color:var(--mut);padding:26px 12px;text-align:center;font-size:13px;margin-top:12px}
+.tw{overflow-x:auto;margin-top:12px}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:14px}
+th{text-align:left;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);padding:10px 8px;border-bottom:1px solid var(--gold)}
+td{padding:12px 8px;border-bottom:1px solid var(--line);color:var(--mut)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+input,select{background:#0e0e0e;border:1px solid #3a3220;color:var(--ink);padding:12px;font-size:15px;min-height:46px;width:100%;border-radius:0}
+input:focus,select:focus{outline:1px solid var(--gold)}
+.bar input{flex:1;min-width:200px}.bar select{width:auto;min-width:150px}
+label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.plan{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--gold);padding:22px}
+.plan b{font:500 38px Georgia,serif;color:var(--gold2)}.plan span{color:var(--mut);display:block}
+.plan p{color:var(--mut);font-size:13px;margin:10px 0 0}
+.note{border-left:2px solid var(--gold);padding:10px 14px;background:#0f0d08;color:var(--mut);font-size:13px;margin:14px 0}
+.calc{color:var(--gold2);font:500 20px Georgia,serif;margin-top:6px}
+footer{border-top:1px solid var(--line);padding:22px 18px;text-align:center;color:var(--mut);font-size:12px;letter-spacing:.1em}
+</style>
+</head>
+<body>
+<header><div class="hd">
+ <div class="logo">S&amp;S GYM<small>BY S&amp;S MEDIA</small></div>
+ <nav id="nav">
+  <a href="#dashboard">Dashboard</a><a href="#members">Members</a><a href="#add-member">Add Member</a><a href="#plans">Plans</a><a href="#payments">Payments</a><a href="#attendance">Attendance</a><a href="#expiry">Expiry</a><a href="#reports">Reports</a><a href="#notifications">Notifications</a><a href="#app-settings">Settings</a>
+ </nav>
+ <button class="out" title="Logout works in the real build">Logout</button>
+</div></header>
+
+<main>
+<div class="note">Website layout preview. Dashes and empty boxes will fill with your real Google Sheet data through n8n. No fake members or numbers are used.</div>
+
+<section class="page" id="dashboard">
+ <div class="hero"><h1>Welcome back, <span>Admin</span></h1><p>Your gym at a glance: members, payments and expiries, live from your records.</p>
+  <a class="btn" href="#add-member">Add New Member</a> <a class="btn o" href="#expiry">View Expiries</a></div>
+ <div class="g k">
+  <div class="card"><div class="kl">Total members</div><div class="kv">—</div></div>
+  <div class="card"><div class="kl">Active</div><div class="kv">—</div></div>
+  <div class="card"><div class="kl">Expired</div><div class="kv">—</div></div>
+  <div class="card"><div class="kl">Pending payments</div><div class="kv">—</div></div>
+  <div class="card"><div class="kl">Total revenue</div><div class="kv">—</div></div>
+  <div class="card"><div class="kl">Monthly revenue</div><div class="kv">—</div></div>
+ </div>
+ <div class="g t">
+  <div class="card"><h3>Membership growth</h3><div class="box">Line chart, new members per month</div></div>
+  <div class="card"><h3>Revenue analytics</h3><div class="box">Bar chart, revenue per month</div></div>
+  <div class="card"><h3>Payment status</h3><div class="box">Paid and pending breakdown</div></div>
+ </div>
+ <div class="g t">
+  <div class="card"><h3>Upcoming expirations</h3><div class="box">Members expiring in 7 days appear here</div></div>
+  <div class="card"><h3>Recent registrations</h3><div class="box">Newest members appear here</div></div>
+ </div>
+</section>
+
+<section class="page" id="members">
+ <div class="ph"><h2>Members</h2><p>Search, filter, edit and manage every member.</p></div>
+ <div class="bar"><input placeholder="Search by name, phone or Member ID"><select><option>All</option><option>Active</option><option>Expired</option><option>Pending</option></select><a class="btn" href="#add-member">Add Member</a></div>
+ <div class="card"><div class="tw"><table><tr><th>Member ID</th><th>Name</th><th>Phone</th><th>Plan</th><th>Expiry</th><th>Payment</th><th>Actions</th></tr>
+ <tr><td colspan="7" style="text-align:center;padding:30px">No members loaded. Rows from your "Members" sheet appear here. Actions: View, Edit, Delete (with confirmation).</td></tr></table></div></div>
+</section>
+
+<section class="page" id="add-member">
+ <div class="ph"><h2>Add New Member</h2><p>Member ID is generated automatically. Expiry date is calculated from the plan.</p></div>
+ <div class="card"><div class="f">
+  <div><label>Full name</label><input placeholder="Member name"></div>
+  <div><label>Phone</label><input type="tel" placeholder="Phone number"></div>
+  <div><label>Plan</label><select id="plan"><option value="1">1 Month</option><option value="3">3 Months</option><option value="6">6 Months</option><option value="12">12 Months</option></select></div>
+  <div><label>Start date</label><input type="date" id="start"></div>
+  <div><label>Amount</label><input type="number" placeholder="Amount"></div>
+  <div><label>Payment status</label><select><option>Paid</option><option>Pending</option></select></div>
+  <div><label>Expiry date (automatic)</label><div class="calc" id="exp">Choose a start date</div></div>
+ </div>
+ <div class="note">Saving sends this member to your n8n registration workflow, then your Google Sheet. It is switched off in this preview.</div>
+ <button class="btn" disabled>Save Member</button></div>
+</section>
+
+<section class="page" id="plans">
+ <div class="ph"><h2>Membership Plans</h2><p>Four plans. Prices are set by you in Settings.</p></div>
+ <div class="plans">
+  <div class="plan"><b>1</b><span>MONTH</span><p>Expiry = start date + 1 month</p></div>
+  <div class="plan"><b>3</b><span>MONTHS</span><p>Expiry = start date + 3 months</p></div>
+  <div class="plan"><b>6</b><span>MONTHS</span><p>Expiry = start date + 6 months</p></div>
+  <div class="plan"><b>12</b><span>MONTHS</span><p>Expiry = start date + 12 months</p></div>
+ </div>
+ <div class="g t" style="margin-top:14px"><div class="card"><h3>Active</h3><div class="kv">—</div></div><div class="card"><h3>Expiring soon</h3><div class="kv">—</div></div><div class="card"><h3>Expired</h3><div class="kv">—</div></div></div>
+</section>
+
+<section class="page" id="payments">
+ <div class="ph"><h2>Payments</h2><p>Paid, pending and outstanding balances.</p></div>
+ <div class="g k"><div class="card"><div class="kl">Paid</div><div class="kv">—</div></div><div class="card"><div class="kl">Pending</div><div class="kv">—</div></div><div class="card"><div class="kl">Outstanding</div><div class="kv">—</div></div></div>
+ <div class="card"><h3>Payment history</h3><div class="tw"><table><tr><th>Member</th><th>Amount</th><th>Date</th><th>Method</th><th>Status</th></tr><tr><td colspan="5" style="text-align:center;padding:26px">No payments loaded yet.</td></tr></table></div>
+ <div class="note">Payment Date and Payment Method need two new sheet columns. I will ask your approval before adding them.</div></div>
+</section>
+
+<section class="page" id="attendance">
+ <div class="ph"><h2>Attendance</h2><p>Check members in by Member ID.</p></div>
+ <div class="bar"><input placeholder="Enter Member ID"><button class="btn" disabled>Check In</button></div>
+ <div class="card"><h3>Today</h3><div class="box">Check-ins appear here. Needs a new "Attendance" tab in your sheet (approval first).</div></div>
+</section>
+
+<section class="page" id="expiry">
+ <div class="ph"><h2>Expiry Management</h2><p>Renew members before they expire.</p></div>
+ <div class="g t"><div class="card"><h3>Expiring in 7 days</h3><div class="box">None loaded</div></div><div class="card"><h3>Expired</h3><div class="box">None loaded</div></div></div>
+ <div class="note">Each row will have a Renew button. Your existing reminder automation keeps running unchanged.</div>
+</section>
+
+<section class="page" id="reports">
+ <div class="ph"><h2>Reports &amp; Analytics</h2><p>Monthly revenue and member growth.</p></div>
+ <div class="g t"><div class="card"><h3>Monthly revenue</h3><div class="box">Chart</div></div><div class="card"><h3>New members</h3><div class="box">Chart</div></div><div class="card"><h3>Plan popularity</h3><div class="box">Chart</div></div></div>
+</section>
+
+<section class="page" id="notifications">
+ <div class="ph"><h2>Notifications</h2><p>Reminder activity from your n8n workflow.</p></div>
+ <div class="card"><div class="tw"><table><tr><th>Member</th><th>Phone</th><th>Last Reminder</th></tr><tr><td colspan="3" style="text-align:center;padding:26px">Reads the "Last Reminder" column. Nothing loaded yet.</td></tr></table></div></div>
+</section>
+
+<section class="page" id="app-settings">
+ <div class="ph"><h2>Settings</h2><p>Gym details and security.</p></div>
+ <div class="card"><div class="f"><div><label>Gym name</label><input placeholder="Gym name"></div><div><label>Currency</label><input placeholder="e.g. INR"></div><div><label>Plan prices</label><input placeholder="Set per plan"></div><div><label>New admin password</label><input type="password" placeholder="Change password"></div></div>
+ <div class="note">Passwords and webhook URLs are stored on the server only, never in the browser.</div><button class="btn" disabled>Save Settings</button></div>
+</section>
+</main>
+<footer>S&amp;S GYM &nbsp;·&nbsp; A PRODUCT OF S&amp;S MEDIA</footer>
+
+<script>
+(function(){
+ var pages=document.querySelectorAll('.page'),links=document.querySelectorAll('#nav a');
+ function go(){
+  var h=(location.hash||'#dashboard').slice(1);
+  if(!document.getElementById(h))h='dashboard';
+  pages.forEach(function(p){p.classList.toggle('on',p.id===h)});
+  links.forEach(function(a){var on=a.getAttribute('href')==='#'+h;a.classList.toggle('on',on);if(on)a.scrollIntoView({inline:'center',block:'nearest'})});
+  window.scrollTo(0,0);
+ }
+ window.addEventListener('hashchange',go);go();
+ var s=document.getElementById('start'),p=document.getElementById('plan'),e=document.getElementById('exp');
+ function calc(){
+  if(!s.value){e.textContent='Choose a start date';return}
+  var d=new Date(s.value+'T00:00:00');var day=d.getDate();
+  d.setMonth(d.getMonth()+parseInt(p.value,10));
+  if(d.getDate()!==day)d.setDate(0);
+  e.textContent=d.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
+ }
+ s.addEventListener('change',calc);p.addEventListener('change',calc);
+})();
+</script>
+</body>
+</html>
